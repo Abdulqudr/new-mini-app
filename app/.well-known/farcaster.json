@@ -1,0 +1,10 @@
+{
+  "name": "New Mini App",
+  "description": "A minimal manifest used for Base mini-app quickstart.",
+  "homeUrl": "http://localhost:3000",
+  "iconUrl": "http://localhost:3000/icon.png",
+  "screenshotUrls": ["http://localhost:3000/screenshot-portrait.png"],
+  "primaryCategory": "social",
+  "tags": ["quickstart"],
+  "version": "1"
+}
